@@ -1,0 +1,833 @@
+{
+  "elapsed_s": 1082.3438382148743,
+  "total_nodes": 7147286334,
+  "capped_rows": [
+    544,
+    546,
+    647,
+    649,
+    656,
+    678,
+    696,
+    1370,
+    1372,
+    1548,
+    1589,
+    1741,
+    1744,
+    2202,
+    2205,
+    2235,
+    2244,
+    2439,
+    2441,
+    2474,
+    2477,
+    2539,
+    2541,
+    2548,
+    2570,
+    2594,
+    2645,
+    2648,
+    2707,
+    2995,
+    3028,
+    3156,
+    3158,
+    3334,
+    3375,
+    3413,
+    3507,
+    3510,
+    3639,
+    3642,
+    3645,
+    3736,
+    3747,
+    3922,
+    4015,
+    4385,
+    4428,
+    4566,
+    4569,
+    4631,
+    4697,
+    4706,
+    4814,
+    4826,
+    4829,
+    4904,
+    4918,
+    5100,
+    5194,
+    5553,
+    5596,
+    5716,
+    5731,
+    5782
+  ],
+  "matches": [],
+  "results": [
+    {
+      "row": 532,
+      "nodes": 63015949,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 500,
+      "nodes": 66773427,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 497,
+      "nodes": 67009751,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1302,
+      "nodes": 66961575,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1103,
+      "nodes": 64373778,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1336,
+      "nodes": 63436488,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1517,
+      "nodes": 45681652,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 765,
+      "nodes": 71361362,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 774,
+      "nodes": 68415639,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 544,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 656,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 529,
+      "nodes": 63463807,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 647,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 678,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1370,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 696,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1548,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1531,
+      "nodes": 74810704,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1629,
+      "nodes": 71288963,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1589,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1741,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1744,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2412,
+      "nodes": 78055083,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2421,
+      "nodes": 77826579,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2235,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2244,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2205,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2202,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2439,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2474,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2539,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2477,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2831,
+      "nodes": 54046903,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2548,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2570,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2805,
+      "nodes": 72211052,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3303,
+      "nodes": 53345493,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2594,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2645,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2648,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3120,
+      "nodes": 78061489,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2995,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2707,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3028,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3156,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3317,
+      "nodes": 74449021,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3807,
+      "nodes": 46940282,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3334,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3510,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3507,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4176,
+      "nodes": 46769263,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3642,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3375,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3645,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3639,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3922,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3736,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3871,
+      "nodes": 74968975,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3747,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4161,
+      "nodes": 46916205,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 3413,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4015,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4287,
+      "nodes": 74984137,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4428,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4385,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4302,
+      "nodes": 74829906,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4984,
+      "nodes": 54007654,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4829,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4814,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4566,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4631,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4697,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4706,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4918,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5064,
+      "nodes": 75170722,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4569,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4904,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 4826,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5342,
+      "nodes": 53834766,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5100,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5194,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5327,
+      "nodes": 53969006,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5500,
+      "nodes": 75169735,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5596,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5553,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 546,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 5731,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 1372,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 649,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 5716,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 5485,
+      "nodes": 75136904,
+      "capped": false,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    },
+    {
+      "row": 2441,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 3158,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 2541,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 10
+    },
+    {
+      "row": 5782,
+      "nodes": 80000001,
+      "capped": true,
+      "match_limit": false,
+      "matches": [],
+      "holes": 9
+    }
+  ]
+}
